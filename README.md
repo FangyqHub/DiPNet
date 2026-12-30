@@ -1,6 +1,8 @@
 # DiPNet: Background Projection with Residual Reliability Control for Infrared Small Target Detection
 
-PyTorch implementation of our infrared small target detection network (DiPNet). [Paper and model architecture (Fig. 2)](https://doi.org/10.1109/TGRS.2026.3763550)
+PyTorch implementation of our infrared small target detection network (DiPNet). [Paper](https://doi.org/10.1109/TGRS.2026.3763550)
+
+![DiPNet background projection and detection architecture](assets/architecture.png)
 
 We make three main contributions.
 
