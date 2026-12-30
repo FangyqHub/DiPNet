@@ -55,11 +55,11 @@ python infer.py --weights runs/nudt/dipnet.pth --image sample.png --output mask.
 
 ## Results
 
-| Dataset | mIoU (%) | nIoU (%) | F1 (%) | Pd (%) | Fa (10⁻⁶) | `--threshold` | `--gain` |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| NUAA-SIRST | 76.72 | 78.17 | 86.83 | 98.02 | 11.92 | 0.70 | 1.0 |
-| NUDT-SIRST | 95.00 | 94.91 | 97.44 | 98.62 | 5.26 | 0.50 | 1.0 |
-| IRSTD-1k | 67.58 | 67.20 | 80.65 | 92.26 | 26.64 | 0.58 | 1.5 |
+| Dataset | mIoU (%) | nIoU (%) | F1 (%) | Pd (%) | Fa (10⁻⁶) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| NUAA-SIRST | 76.72 | 78.17 | 86.83 | 98.02 | 11.92 |
+| NUDT-SIRST | 95.00 | 94.91 | 97.44 | 98.62 | 5.26 |
+| IRSTD-1k | 67.58 | 67.20 | 80.65 | 92.26 | 26.64 |
 
 ## Citation
 
